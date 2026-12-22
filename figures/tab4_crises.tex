@@ -1,0 +1,24 @@
+% needs \usepackage{booktabs}
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Crises. Q: QLIKE, C: coverage of the 95\% interval. Onset: forecast made before the shock, target contains it. GP widening: width relative to the other weeks of the same year. 2008 and 2014--15 lie in the training years and use models fitted on earlier weeks only.}
+\label{tab:crisis}
+\begin{tabular}{lrrrrrrrr}
+\toprule
+ & weeks & Q HAR & Q Ridge & Q GP & C HAR & C Ridge & C GP & GP widening \\
+\midrule
+2008 crisis, onset & 5 & 0.82 & 0.70 & 0.38 & 0.00 & 0.00 & 1.00 & -- \\
+2008 crisis, after & 28 & 2.19 & 1.35 & 0.28 & 0.00 & 0.00 & 1.00 & -- \\
+2014-15 collapse, onset & 4 & 0.29 & 0.43 & 0.34 & 1.00 & 0.75 & 0.75 & -- \\
+2014-15 collapse, after & 57 & 0.16 & 0.18 & 0.39 & 0.89 & 0.89 & 0.84 & -- \\
+COVID 2020, onset & 5 & 9.24 & 9.31 & 8.94 & 0.00 & 0.00 & 0.00 & 1.02 \\
+COVID 2020, after & 16 & 1.62 & 1.08 & 0.97 & 0.38 & 0.25 & 0.38 & 1.13 \\
+Ukraine 2022, onset & 4 & 1.95 & 0.88 & 0.69 & 0.50 & 0.50 & 0.50 & 1.02 \\
+Ukraine 2022, after & 18 & 0.36 & 0.22 & 0.22 & 0.94 & 0.94 & 0.89 & 1.06 \\
+2026 shock, onset & 5 & 2.52 & 1.10 & 1.30 & 0.40 & 0.40 & 0.40 & 0.99 \\
+2026 shock, after & 17 & 0.18 & 0.09 & 0.09 & 0.94 & 1.00 & 0.94 & 1.03 \\
+\bottomrule
+\end{tabular}
+\end{table}

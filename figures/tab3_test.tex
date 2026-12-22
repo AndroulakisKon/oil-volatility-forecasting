@@ -1,0 +1,23 @@
+% needs \usepackage{booktabs}
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Test 2020--2026, expanding window re-estimated every January. DM: Diebold--Mariano statistic on QLIKE against HAR (positive = lower loss than HAR), Newey--West variance and HLN correction. Holm: p adjusted for the eight comparisons.}
+\label{tab:test}
+\begin{tabular}{lrrrrrrr}
+\toprule
+ & RMSE & MAE & QLIKE & coverage & DM & p & Holm p \\
+\midrule
+HAR (OLS) & 0.412 & 0.306 & 0.488 & 0.870 & -- & -- & -- \\
+Ridge HAR & 0.411 & 0.305 & 0.489 & 0.870 & -0.277 & 0.782 & 0.782 \\
+Ridge +OVX, VIX & 0.369 & 0.274 & 0.385 & 0.876 & 2.471 & 0.014 & 0.112 \\
+Ridge +inventories & 0.372 & 0.276 & 0.395 & 0.879 & 2.252 & 0.025 & 0.151 \\
+Ridge +USD, GPR & 0.372 & 0.277 & 0.395 & 0.873 & 2.195 & 0.029 & 0.151 \\
+GP all weeks, 8 & 0.399 & 0.303 & 0.417 & 0.827 & 1.171 & 0.242 & 0.485 \\
+GP all weeks, 5 & 0.383 & 0.286 & 0.416 & 0.841 & 1.676 & 0.095 & 0.284 \\
+GP subsamples, 8 (main) & 0.378 & 0.282 & 0.390 & 0.867 & 2.051 & 0.041 & 0.164 \\
+GP subsamples, 5 & 0.371 & 0.276 & 0.387 & 0.882 & 2.308 & 0.022 & 0.151 \\
+\bottomrule
+\end{tabular}
+\end{table}

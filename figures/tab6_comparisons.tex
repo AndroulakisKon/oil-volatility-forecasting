@@ -1,0 +1,29 @@
+% needs \usepackage{booktabs}
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Main comparisons on QLIKE. Positive DM: the model has the lower loss than the benchmark.}
+\label{tab:comparisons}
+\begin{tabular}{lrrrr}
+\toprule
+ & benchmark & model & DM & p \\
+\midrule
+Validation: Ridge vs HAR & 0.138 & 0.131 & 0.359 & 0.720 \\
+Validation: Ridge all vs Ridge & 0.131 & 0.135 & -0.631 & 0.529 \\
+Validation: GP vs HAR & 0.138 & 0.141 & -0.140 & 0.889 \\
+Validation: GP vs Ridge & 0.131 & 0.141 & -1.144 & 0.254 \\
+Validation: GP 5 vs Ridge & 0.131 & 0.141 & -2.105 & 0.037 \\
+Test: Ridge vs HAR & 0.488 & 0.385 & 2.471 & 0.014 \\
+Test: Ridge all vs Ridge & 0.385 & 0.395 & -1.301 & 0.194 \\
+Test: GP vs HAR & 0.488 & 0.390 & 2.051 & 0.041 \\
+Test: GP vs Ridge & 0.385 & 0.390 & -0.450 & 0.653 \\
+Test: GP 5 vs Ridge & 0.385 & 0.387 & -0.355 & 0.723 \\
+Test excl. 2020: Ridge vs HAR & 0.302 & 0.212 & 2.699 & 0.007 \\
+Test excl. 2020: Ridge all vs Ridge & 0.212 & 0.217 & -0.891 & 0.374 \\
+Test excl. 2020: GP vs HAR & 0.302 & 0.230 & 2.004 & 0.046 \\
+Test excl. 2020: GP vs Ridge & 0.212 & 0.230 & -2.199 & 0.029 \\
+Test excl. 2020: GP 5 vs Ridge & 0.212 & 0.213 & -0.343 & 0.732 \\
+\bottomrule
+\end{tabular}
+\end{table}

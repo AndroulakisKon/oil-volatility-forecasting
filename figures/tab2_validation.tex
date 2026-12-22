@@ -1,0 +1,23 @@
+% needs \usepackage{booktabs}
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Validation 2017--2019, models fitted on 2007--2016. RMSE and MAE of log volatility, QLIKE on variances, coverage of the 95\% interval.}
+\label{tab:val}
+\begin{tabular}{lrrrr}
+\toprule
+ & RMSE & MAE & QLIKE & coverage \\
+\midrule
+HAR (OLS) & 0.264 & 0.214 & 0.138 & 0.954 \\
+Ridge HAR & 0.262 & 0.213 & 0.137 & 0.947 \\
+Ridge +OVX, VIX & 0.256 & 0.209 & 0.131 & 0.941 \\
+Ridge +inventories & 0.263 & 0.211 & 0.139 & 0.934 \\
+Ridge +USD, GPR & 0.260 & 0.209 & 0.135 & 0.928 \\
+GP all weeks, 8 & 0.297 & 0.231 & 0.199 & 0.842 \\
+GP all weeks, 5 & 0.275 & 0.225 & 0.149 & 0.908 \\
+GP subsamples, 8 (main) & 0.266 & 0.214 & 0.141 & 0.961 \\
+GP subsamples, 5 & 0.265 & 0.216 & 0.141 & 0.947 \\
+\bottomrule
+\end{tabular}
+\end{table}

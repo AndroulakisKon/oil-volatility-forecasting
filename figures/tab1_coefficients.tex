@@ -1,0 +1,24 @@
+% needs \usepackage{booktabs}
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{OLS on the training sample 2007--2016, Newey--West z-statistics (5 lags) in brackets.}
+\label{tab:coef}
+\begin{tabular}{lrr}
+\toprule
+ & HAR & HAR-X (all inputs) \\
+\midrule
+constant & -0.207 (-3.6) & -3.385 (-5.8) \\
+RV, day & 0.008 (0.8) & 0.002 (0.2) \\
+RV, week & 0.046 (1.3) & 0.019 (0.5) \\
+RV, month & 0.771 (15.0) & 0.304 (3.3) \\
+OVX &  & 0.694 (5.9) \\
+VIX &  & -0.008 (-0.1) \\
+inventories &  & 0.002 (1.2) \\
+USD change &  & 0.608 (0.7) \\
+GPR &  & 0.016 (0.3) \\
+R squared & 0.671 & 0.731 \\
+\bottomrule
+\end{tabular}
+\end{table}

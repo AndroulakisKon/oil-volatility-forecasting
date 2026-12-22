@@ -1,0 +1,8 @@
+file,description,source,url,licence,retrieved_utc
+wti_price.csv,"WTI crude oil spot price, Cushing OK, USD/bbl, daily",FRED (EIA),https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO,"Public domain, citation requested (FRED tag; cite the source and FRED)",2026-09-25 15:13
+brent_price.csv,"Brent crude oil spot price, USD/bbl, daily",FRED (EIA),https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU,"Public domain, citation requested (FRED tag; cite the source and FRED)",2026-09-25 15:13
+ovx.csv,"CBOE Crude Oil Volatility Index (OVX), daily close",FRED (CBOE),https://fred.stlouisfed.org/graph/fredgraph.csv?id=OVXCLS,"Copyright Cboe, citation required (FRED tag: 'Copyrighted: Citation Required')",2026-09-25 15:13
+vix.csv,"CBOE Volatility Index (VIX), daily close",FRED (CBOE),https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS,"Copyright Cboe, citation required (FRED tag: 'Copyrighted: Citation Required')",2026-09-25 15:13
+usd_index.csv,"Nominal broad U.S. dollar index, daily",FRED (Federal Reserve Board),https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS,"Public domain, citation requested (FRED tag; cite the source and FRED)",2026-09-25 15:13
+crude_inventories.xls,"Weekly U.S. ending stocks of crude oil excl. SPR, thousand barrels (sheet 'Data 1')",U.S. Energy Information Administration,https://www.eia.gov/dnav/pet/hist_xls/WCESTUS1w.xls,"U.S. government data, public domain (cite EIA)",2026-09-25 15:09
+gpr_daily.xls,"Daily Geopolitical Risk Index (Caldara & Iacoviello, 2022, AER)",matteoiacoviello.com/gpr.htm,https://www.matteoiacoviello.com/gpr_files/data_gpr_daily_recent.xls,CC BY (credit the authors and the website),2026-09-25 15:09

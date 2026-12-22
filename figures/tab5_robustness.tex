@@ -1,0 +1,25 @@
+% needs \usepackage{booktabs}
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Post-test robustness, QLIKE on 2020--2026. p: Diebold--Mariano of Ridge (+OVX, VIX) against HAR. p GP: GP (8 inputs) against that Ridge, two-sided. GP only re-estimated for the timing checks.}
+\label{tab:robust}
+\begin{tabular}{lrrrrrrr}
+\toprule
+ & weeks & HAR & Ridge & p & Ridge all & GP & p GP \\
+\midrule
+as tested & 347 & 0.488 & 0.385 & 0.014 & 0.395 & 0.390 & 0.653 \\
+EIA corrected & 347 & 0.488 & 0.385 & 0.014 & 0.395 & 0.390 & 0.655 \\
+inventories one week older & 347 & 0.488 & 0.385 & 0.014 & 0.394 & -- & -- \\
+GPR as published & 347 & 0.488 & 0.385 & 0.014 & 0.398 & 0.392 & 0.501 \\
+OVX, VIX one day earlier & 347 & 0.488 & 0.411 & 0.033 & 0.414 & -- & -- \\
+all timing corrections & 347 & 0.488 & 0.411 & 0.033 & 0.418 & 0.412 & 0.974 \\
+HAR 5/21/63 & 347 & 0.535 & 0.416 & 0.010 & 0.423 & -- & -- \\
+GPR acts and threats & 347 & 0.488 & 0.385 & 0.014 & 0.383 & -- & -- \\
+WTI & 338 & 0.596 & 0.432 & 0.055 & 0.429 & -- & -- \\
+without targets with 21 Apr 2020 & 342 & 0.445 & 0.358 & 0.008 & 0.366 & 0.367 & 0.344 \\
+without 2020 & 295 & 0.302 & 0.212 & 0.007 & 0.217 & 0.230 & 0.029 \\
+\bottomrule
+\end{tabular}
+\end{table}

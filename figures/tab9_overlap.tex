@@ -1,0 +1,23 @@
+% needs \usepackage{booktabs}
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Ridge (+OVX, VIX) against HAR on test QLIKE under different treatments of the overlapping targets. Positive gain: Ridge has the lower loss.}
+\label{tab:overlap}
+\begin{tabular}{lrrrr}
+\toprule
+ & weeks & gain & DM & p \\
+\midrule
+all weeks, 4 lags & 347 & 0.103 & 2.471 & 0.014 \\
+all weeks, 8 lags & 347 & 0.103 & 2.612 & 0.009 \\
+all weeks, 12 lags & 347 & 0.103 & 2.654 & 0.008 \\
+all weeks, 26 lags & 347 & 0.103 & 2.752 & 0.006 \\
+every 5th week, start 1 & 70 & 0.085 & 1.360 & 0.178 \\
+every 5th week, start 2 & 70 & 0.155 & 1.656 & 0.102 \\
+every 5th week, start 3 & 69 & 0.110 & 1.475 & 0.145 \\
+every 5th week, start 4 & 69 & 0.082 & 2.642 & 0.010 \\
+every 5th week, start 5 & 69 & 0.083 & 1.792 & 0.078 \\
+\bottomrule
+\end{tabular}
+\end{table}

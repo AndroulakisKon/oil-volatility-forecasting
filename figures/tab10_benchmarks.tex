@@ -1,0 +1,18 @@
+% needs \usepackage{booktabs}
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{Simple benchmarks, added after the test. p: two-sided Diebold--Mariano test on test QLIKE. Coverage of the 95\% interval on test.}
+\label{tab:bench}
+\begin{tabular}{lrrrrr}
+\toprule
+ & val QLIKE & test QLIKE & coverage & p vs HAR & p vs Ridge \\
+\midrule
+Naive: last month & 0.159 & 0.489 & 0.859 & 0.989 & 0.021 \\
+OVX, VIX only & 0.161 & 0.387 & 0.905 & 0.056 & 0.937 \\
+HAR & 0.138 & 0.488 & 0.870 & -- & 0.014 \\
+Ridge HAR + OVX, VIX & 0.131 & 0.385 & 0.876 & 0.014 & -- \\
+\bottomrule
+\end{tabular}
+\end{table}

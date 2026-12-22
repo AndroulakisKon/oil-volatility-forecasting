@@ -1,0 +1,22 @@
+% needs \usepackage{booktabs}
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\caption{GP diagnostics. Noise at the lower bound ($10^{-5}$) with a training RMSE near zero means that the GP interpolates its training weeks.}
+\label{tab:gpdiag}
+\begin{tabular}{lrrr}
+\toprule
+ & fits & noise at bound & median train RMSE \\
+\midrule
+train: all weeks, 8 & 1 & 0 & 0.082 \\
+train: all weeks, 5 & 1 & 0 & 0.096 \\
+train: subsamples, 8 & 5 & 5 & 9.4e-06 \\
+train: subsamples, 5 & 5 & 4 & 9.6e-06 \\
+refits: all weeks, 8 & 7 & 0 & 0.12 \\
+refits: subsamples, 8 & 35 & 22 & 8.6e-06 \\
+refits: all weeks, 5 & 7 & 0 & 0.27 \\
+refits: subsamples, 5 & 35 & 17 & 0.00053 \\
+\bottomrule
+\end{tabular}
+\end{table}

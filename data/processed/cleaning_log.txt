@@ -1,0 +1,22 @@
+Brent raw: 9092 prices, 1987-05-20 to 2026-09-22
+Brent: 196 days without a price since 2006 (mostly holidays) dropped
+WTI: 290 days without a price since 2006 (mostly holidays) dropped
+Brent: 9091 daily log returns; 171 are exactly zero (price unchanged)
+Brent largest absolute log returns: 2020-04-21 0.644, 2020-04-22 0.412, 1991-01-17 0.361 - observed prices, kept as they are
+WTI: non-positive spot price on 2020-04-20 (-36.98 USD); FRED reports the spot price, the May futures contract settled at -37.63
+WTI: 2 returns undefined because they involve that price; every volatility window or target that contains one is left missing (robustness series only)
+Daily HAR term: zero returns floored at the smallest non-zero squared return of 2007-2016 (Brent 6.02e-09, WTI 8.89e-09)
+Weekly grid: 1011 Fridays, 2007-05-11 (first Friday with OVX data; OVX starts 2007-05-10) to 2026-09-18
+Anchor day differs from the Friday in 32 weeks (Friday holiday)
+OVX, VIX: close on the anchor day (or the last close before it), in logs
+USD: 21-trading-day log change of DTWEXBGS, last value dated on or before Friday t-1 (H.10 publication lag)
+Inventories: % deviation of WCESTUS1 from its same-ISO-week mean over the previous 5 years; latest report public by Friday t (normally week ending t-1, released Wednesday)
+Inventories: weeks using an older report because of a late EIA release: 2022-06-24 uses week ending 2022-06-10
+Inventories, post-test correction (inv_dev_pub): differs from the tested feature in 2025-12-26 (EIA release of 29 Dec 2025)
+GPR daily: 15239 days, 1985-01-01 to 2026-09-21, all seven weekdays present
+GPR, post-test check (gpr_lag): the same mean ending on Monday t-4, the last weekly update before the forecast
+GPR: weekly mean of the daily index over the 7 days to Friday t, in logs (headline GPRD in the model; ACT/THREAT for robustness)
+Dropped 4 weeks with a missing core variable: y=4
+Split sizes (weeks): train=499, gap=9, val=152, test=347
+Purged gap weeks: 2016-12-02, 2016-12-09, 2016-12-16, 2016-12-23, 2016-12-30, 2019-12-06, 2019-12-13, 2019-12-20, 2019-12-27
+Final panel: 1007 weeks, 2007-05-11 to 2026-08-21 (last target window ends 2026-09-22)
