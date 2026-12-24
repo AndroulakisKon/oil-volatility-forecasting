@@ -2,6 +2,10 @@
 
 Semester project, Advanced Data Analytics (HEC Lausanne, autumn 2026). Konstantinos Androulakis.
 
+## Video
+
+[Watch the 15-minute project presentation](https://drive.google.com/file/d/1417v5ZiScF6hBw6n4HJPI6pFKXMjdDRt/view?usp=drive_link)
+
 **Question.** Can OVX, VIX, U.S. crude inventories, the U.S. dollar and geopolitical risk forecast next-month
 realized volatility of crude oil (Brent) better than the standard HAR model? And can a Gaussian Process provide
 reliable uncertainty around these forecasts?
