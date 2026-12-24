@@ -33,6 +33,7 @@ The most significant contribution was organisational. With the AI's help I arriv
 
 **2. Performance**
 At first, several steps were slow enough to limit how often I could rerun the analysis. The AI helped me identify the bottlenecks and replace them with more efficient implementations. The whole pipeline can now be rerun from start to finish in a fresh Nuvolos kernel, which was essential for reproducibility.
+Before submission, I also used it to check the paper and the repository against the course requirements, to re-run the code on a separate copy, and to suggest corrections and wording for the README and this declaration. I assessed each suggestion and made the changes myself.
 
 **3. Methodological review**
 I used the AI as a second pair of eyes on the points where forecasting studies most often go wrong: look-ahead bias, publication delays in the weekly EIA data, overlapping forecast targets and the statistical comparison of forecasts. After the test, it supported a timing audit of the data. Whenever it explained a method, I checked the explanation against the original literature before applying it.
