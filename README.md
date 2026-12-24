@@ -25,8 +25,8 @@ reliable uncertainty around these forecasts?
 * Its uncertainty is not reliable: about 87% coverage for a 95% interval, about the same as HAR, and the intervals
   widen only slightly and late in a crisis. At the onset of the 2020, 2022 and 2026 shocks, coverage was 0% to 50%.
 
-**What is post-test.** The test was first run on 21 Nov 2026 (commit `31276ec`) and the main results keep that
-specification. `03b_robustness.ipynb`, the GP diagnostics and the cells marked *post-test* in `03_model.ipynb` came
+**What is post-test.** The test was first run on 21 Nov 2026 and the main results keep that
+specification. The work was developed in an earlier repository and moved to this one on 22 Dec 2026, so the earlier commit history is not included here. `03b_robustness.ipynb`, the GP diagnostics and the cells marked *post-test* in `03_model.ipynb` came
 later. They were not used to choose a model. The inventory feature keeps the timing that was tested, which misses
 the late EIA release of 29 Dec 2025 (one week). The corrected feature is tested in 03b.
 
