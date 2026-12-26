@@ -8,7 +8,7 @@
 
 ## Summary
 
-Throughout this project I used Claude (Anthropic) as a supportive technical assistant. I defined the tasks; the AI helped with specific parts of the implementation and acted as a reviewer. Its main contributions were to the organisation of the codebase, the speed of the pipeline and the review of my methodology. Every decision on the research question, the data, the model design and the interpretation of results was mine. All AI-assisted code was read, tested and, where needed, corrected by me.
+Throughout this project I used Claude (Anthropic) as a supportive technical assistant. I defined the tasks; the AI helped with specific parts of the implementation and acted as a reviewer.Its main contributions were to the organisation of the codebase, the speed of the pipeline, the implementation of the Gaussian Process functions and the review of my methodology. Every decision on the research question, the data, the model design and the interpretation of results was mine. All AI-assisted code was read, tested and, where needed, corrected by me.
 
 ---
 
@@ -21,7 +21,7 @@ Throughout this project I used Claude (Anthropic) as a supportive technical assi
 | Modelling | `03_model.ipynb` | Review of the evaluation code; discussion of HAC errors, the Diebold–Mariano test and GP diagnostics |
 | Robustness (post-test) | `03b_robustness.ipynb` | Support for the post-test timing audit (EIA release dates, GPR publication day, OVX/VIX closing time) and the implementation of several checks |
 | Figures and tables | `04_figures.ipynb` | Support for the plotting layout (colour-blind palette, log-scale axes) and the `to_tex` table writer |
-| Shared functions | `helpers.py` | Organisation of shared code and performance improvements |
+| Shared functions | `helpers.py` | Organisation of shared code and performance improvements. Helped me implement the Gaussian Process functions `make_gp()` and `fit_gp()`: the kernel, the five fits on every fifth week, and their combination into one forecast mean and variance |
 | Debugging | all files | Explaining Python, pandas, statsmodels and scikit-learn error messages |
 
 ---
