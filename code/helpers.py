@@ -3,6 +3,7 @@ helpers.py - shared functions used by every stage (loading the raw files,
 alignment by publication date, models, evaluation).
 
 Import from a notebook in code/:  import helpers as h
+# AI disclosure: make_gp() and fit_gp() were implemented with help from Claude (Anthropic).
 
 """
 
